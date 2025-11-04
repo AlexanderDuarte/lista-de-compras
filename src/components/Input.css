@@ -1,0 +1,193 @@
+@keyframes anim_start-form {
+  0%{
+    opacity: 0%;
+    transform: translateY(100px) scaleY(50%);
+  }
+  
+}
+
+
+@keyframes anim_start-input{
+  0%{
+    opacity: 0;
+    transform: scale(50%)
+  }
+}
+
+@keyframes anim_start-button{
+  0%{
+    opacity: 0%;
+    transform: scale(130%) translateY(-100px);
+  }
+}
+
+.titulo-form{
+  padding: 10px;
+  font-size: 20px;
+  font-weight: 700;
+}
+.container-form{
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  z-index: 3;
+}
+
+.form {
+  background-color:rgb(255, 255, 255);
+  width: 90vw;
+  left: 5vw;
+  padding: 20px;
+  border-radius: 15px;
+  z-index: 4;
+  position: absolute;
+  margin: 50px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  animation: anim_start-form 0.3s ease;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  width: 100%;
+}
+
+.form input[type="text"],
+input[type="number"] {
+  text-align: center;
+  border: none;
+  line-height: 1.7rem;
+  margin-top: 2px;
+  background-color: #eacab7;
+  font-size: 24px;
+  font-weight: 600;
+  color: #000;
+}
+
+.form input:focus {
+  outline: none;
+  touch-action: none !important;
+  font-size: 24px !important;
+}
+
+
+
+.button {
+  margin-top: 10px;
+  padding: 10px 50px;
+  background-color: #b44f13;
+  border-radius: 15px;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 600;
+  border: none;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+  animation: anim_start-button 0.5s ease;
+}
+
+.button:active{
+  transform: scale(95%);
+}
+
+
+
+.label-item{
+  animation: anim_start-input 0.33s ease;
+
+}
+
+.label-quantity{
+  animation: anim_start-input 0.44s ease;
+}
+
+.label-item,
+.label-quantity{
+  font-weight: 600;
+  font-size: 24px;
+  margin-bottom: 10px;
+  padding: 10px;
+  background-color: #eacab7;
+  border-radius: 15px;
+  color: #ac5151;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+  
+}
+
+.label-value {
+    position: relative;
+    padding-left: 20px;
+    font-weight: 600;
+    font-size: 24px;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #eacab7;
+    border-radius: 15px;
+    color: #ac5151;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+    animation: anim_start-input 0.55s ease;
+  }
+
+  /* .label-value::before {
+    content: "\20AC";
+    position: absolute;
+    left: 130px;
+    top: 71%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: #000; */
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.btn-add-item{
+  position: fixed;
+  right: 20px;
+  bottom: 60px;
+  z-index: 3;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #d47739;
+  color: white;
+  border: none;
+  font-size: 40px;
+  line-height: 40px;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.btn-add-item:active{
+  transform: scale(90%);
+}
+
+.btn-close-form{
+  width: 40px;
+  height: 40px;
+  background-color: chocolate;
+  border-radius: 50%;
+  border: none;
+  position: absolute;
+  top: -15px;
+  z-index: 3;
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.btn-close-form:active{
+  transform: scale(90%);
+}
