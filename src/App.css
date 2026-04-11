@@ -114,6 +114,7 @@
     color: black;
 }
 .clearList {
+  margin-top: 16px;
   padding: 16px;
   border-radius: 15px;
   border: none;
